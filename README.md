@@ -1,2 +1,2 @@
 # roblox-tests
-a repository of small open source scripts
+A repository of small open source scripts for roblox for experiments!
