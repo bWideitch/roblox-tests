@@ -17,3 +17,7 @@ for i, v in pairs(getinstances()) do
         end
     end
 end 
+
+if global.gethwid then
+    global.gethwid = dummy
+end
